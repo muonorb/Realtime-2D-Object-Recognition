@@ -1,0 +1,18 @@
+# Build outputs
+objrec
+experiments
+*.o
+*.dSYM/
+
+# Everything the programs generate (rebuild with ./reproduce.sh)
+output/
+
+# Old LaTeX build; the final report is Project3_report.pdf
+report/report.pdf
+report/*.aux
+report/*.log
+report/*.out
+
+# OS / editor
+.DS_Store
+.vscode/

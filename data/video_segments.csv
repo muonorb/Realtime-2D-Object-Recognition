@@ -1,0 +1,8 @@
+# true label of each part of Test_Video.mp4: start_seconds,end_seconds,label
+# (marked by watching the video; the gaps between objects are hand movements)
+0,11.5,spoon
+11.5,26.5,fork
+26.5,44.5,leaf
+44.5,59.5,cell
+59.5,74.5,screw
+74.5,89,banana
